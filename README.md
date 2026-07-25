@@ -15,4 +15,4 @@ I build practical software across AI-enabled web applications, developer tooling
 - Building end-to-end products with clear setup and deployment paths
 - Integrating AI, media-processing, and third-party APIs
 - Automating repetitive developer workflows with small, dependable tools
-- Keeping projects reproducible through documentation, environment templates, and CI
+- Keeping projects reproducible through documentation, environment templates, and repeatable build commands
