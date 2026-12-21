@@ -1,17 +1,19 @@
-# Hi, I'm ycx2004
+![ycx2004 · RAG, LoRA and LLM agents](./assets/layers.svg)
 
-I build practical software across quantitative trading systems and developer tooling.
+I build **RAG applications** and fine-tune **Qwen** for reasoning and code. &nbsp; [简体中文](./README.zh-CN.md)
 
-## Selected projects
+### RAG · A shopping agent
 
-| Project | What it demonstrates | Stack |
-| --- | --- | --- |
-| **Crypto Trading System** · Private portfolio project | Exchange adapters, strategy execution, risk controls, Redis data pipelines, and a monitoring interface for OKX/Binance trading | C++, Python, Redis, Vue |
-| [Claude Profile Manager](https://github.com/ycx2004/claude-profile-manager) | Safe switching between Claude Code OAuth sessions, API keys, proxies, and custom endpoints | Bash, jq, curl |
+> Find me headphones for a long flight, $100 max.
 
-## Engineering focus
+In my local prototype, Qdrant retrieves candidates from a sample catalog. A reranker scores how well they suit a long flight, and code filters out anything over budget. I measure ranking quality (NDCG@5), coverage (Recall@5), and constraint violations separately.
 
-- Building end-to-end products with clear setup and deployment paths
-- Integrating AI, media-processing, and third-party APIs
-- Automating repetitive developer workflows with small, dependable tools
-- Keeping projects reproducible through documentation, environment templates, and repeatable build commands
+### LoRA · Qwen3.5-9B
+
+I use ms-swift to train separate adapters for reasoning and code. On the reasoning task, I compare **BF16 LoRA** with **NF4 QLoRA** by tracking peak GPU memory, training throughput, and validation loss. I recheck the loss after merging the adapter into the base model.
+
+### Open source
+
+- **[Bilibili + YouTube Digest](https://github.com/ycx2004/bilibili-youtube-digest)** · Added multi-part video support and [regression tests](https://github.com/ycx2004/bilibili-youtube-digest/blob/main/tests/bilibili-subtitle-mismatch.test.js) for mismatched Bilibili subtitles.
+- **[Claude Profile Manager](https://github.com/ycx2004/claude-profile-manager)** · Fixed profile switching in zsh and [gateway authentication upstream](https://github.com/Evan-Huang-yf/cc-cli/pull/2).
+- **[Paper Notes Reader](https://github.com/ycx2004/paper-notes-reader)** · A searchable Markdown reader with MathJax for my [motion planning notes](https://ycx2004.github.io/paper-notes-reader/).
